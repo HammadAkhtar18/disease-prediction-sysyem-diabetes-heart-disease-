@@ -1,0 +1,5 @@
+{
+  "disease": "diabetes",
+  "best_model": "random_forest",
+  "best_roc_auc": 0.8175925925925925
+}

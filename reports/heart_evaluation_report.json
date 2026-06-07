@@ -1,0 +1,5 @@
+{
+  "disease": "heart",
+  "best_model": "logistic_regression",
+  "best_roc_auc": 0.9891774891774892
+}
